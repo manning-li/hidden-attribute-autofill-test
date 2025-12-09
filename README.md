@@ -20,11 +20,13 @@ pip install -r requirements.txt
 1.  Download the matching **WebDriver** for your current browser version:
     * **Chrome**: [ChromeDriver Downloads](https://googlechromelabs.github.io/chrome-for-testing/)
     * **Edge**: [Edge Driver Downloads](https://developer.microsoft.com/en-us/microsoft-edge/tools/webdriver/)
+2.  Create folder `Code/Driver/`.
 2.  Copy downloaded **WebDriver** into the `Code/Driver/` directory.
 
 ### Step 3: Download Extensions
 1.  Download the extensions from browser official stores.
-2.  Copy downloaded extension folders into the `Code/Extension/` directory.
+2.  Create folder `Code/Extension/`.
+3.  Copy downloaded extension folders into the `Code/Extension/` directory.
 
 ### Step 4: Configuration
 Replace browser path in `Code/config/common_config.py` with the actual path on your local machine.
